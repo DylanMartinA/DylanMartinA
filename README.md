@@ -70,7 +70,7 @@
           <pre>
 I have a very bad habit of building my own versions of things that someone smarter than me already built. 
 <br>
-<a href="https://dylanmartin.dev">[portfolio]</a> (outdated; new version in progress)</pre>
+<a href="https://dylanmartin.dev">[portfolio]</a> (new and improved)</pre>
         </td>
       </tr>
       <tr>
